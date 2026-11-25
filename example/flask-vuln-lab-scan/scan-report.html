@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>mini-vulnscan 扫描报告</title>
+<style>
+ body { font-family: "Microsoft YaHei", sans-serif; max-width: 860px; margin: 24px auto; padding: 0 16px; color:#222; }
+ h1 { border-bottom: 2px solid #345; padding-bottom: 8px; }
+ .meta { background:#f3f6f9; border:1px solid #dde; padding:10px 14px; border-radius:6px; font-size:14px; }
+ .card { border:1px solid #ccc; border-left:4px solid #b22; border-radius:6px; margin:14px 0; padding:10px 14px; }
+ .badge { color:#fff; border-radius:4px; padding:2px 8px; font-size:12px; }
+ .title { font-weight:600; margin-left:8px; }
+ .row { margin:6px 0; font-size:14px; line-height:1.5; }
+ code { background:#f0f0f4; padding:1px 5px; border-radius:3px; font-size:13px; }
+ .foot { color:#888; font-size:12px; margin-top:20px; }
+</style></head><body>
+<h1>mini-vulnscan 扫描报告</h1>
+<div class="meta">目标 <code>http://127.0.0.1:5000</code> ｜
+扫描时间 2026-11-25 20:04:33 ｜ 指纹 <b>Flask/Werkzeug</b> ｜
+发现 <b>3</b> 条</div>
+
+  <div class="card">
+    <div class="head"><span class="badge" style="background:#888">Low · 低危</span>
+      <span class="title">1. 缺失安全响应头: X-Content-Type-Options</span></div>
+    <div class="row"><b>URL</b> <code>http://127.0.0.1:5000</code></div>
+    <div class="row"><b>参数</b> <code>-</code></div>
+    <div class="row"><b>证据</b> 响应头中未包含 X-Content-Type-Options</div>
+    <div class="row"><b>说明</b> 缺少 X-Content-Type-Options，浏览器可能 MIME 嗅探</div>
+  </div>
+  <div class="card">
+    <div class="head"><span class="badge" style="background:#888">Low · 低危</span>
+      <span class="title">2. 缺失安全响应头: X-Frame-Options</span></div>
+    <div class="row"><b>URL</b> <code>http://127.0.0.1:5000</code></div>
+    <div class="row"><b>参数</b> <code>-</code></div>
+    <div class="row"><b>证据</b> 响应头中未包含 X-Frame-Options</div>
+    <div class="row"><b>说明</b> 缺少 X-Frame-Options，存在点击劫持风险</div>
+  </div>
+  <div class="card">
+    <div class="head"><span class="badge" style="background:#888">Low · 低危</span>
+      <span class="title">3. 缺失安全响应头: Content-Security-Policy</span></div>
+    <div class="row"><b>URL</b> <code>http://127.0.0.1:5000</code></div>
+    <div class="row"><b>参数</b> <code>-</code></div>
+    <div class="row"><b>证据</b> 响应头中未包含 Content-Security-Policy</div>
+    <div class="row"><b>说明</b> 缺少 Content-Security-Policy，XSS 防护纵深不足</div>
+  </div>
+<p class="foot">本报告由 mini-vulnscan 自动生成，结论以人工复核为准。</p>
+</body></html>

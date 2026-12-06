@@ -60,3 +60,14 @@ miniscan/
 ## 免责声明
 
 本工具仅用于**对自有系统或已获授权的测试目标**进行安全评估。未经授权对他人系统进行扫描可能违反法律法规。使用者对扫描行为承担全部责任。
+
+## 作品集导航
+
+本项目是安全求职作品集的一部分，其余项目按能力链条组织：
+
+- **[cve-labs](https://github.com/tieqianhao/cve-labs)** — 四个校招高频 CVE 的真实复现（Shiro-550 / Log4Shell / Fastjson / Spring4Shell），Docker 靶标 + 手写利用 + 检测规则
+- **[pentest-report-generator](https://github.com/tieqianhao/pentest-report-generator)** — 渗透报告生成器：一份 Markdown 渲染出企业级 HTML / DOCX / PDF 交付件
+- **[sec-interview-bank](https://github.com/tieqianhao/sec-interview-bank)** — 300 题安全岗面试题库，每题含答案 / 追问链 / 踩坑点
+- **[llm-vuln-eval](https://github.com/tieqianhao/llm-vuln-eval)** — LLM 漏洞检测可复现评测：NIST Juliet 基准 + 提示词工程对照
+
+完整作品集、求职方向与技术主线见 [GitHub 主页](https://github.com/tieqianhao)。
